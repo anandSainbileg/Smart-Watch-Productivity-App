@@ -6,7 +6,7 @@ import AVFoundation
 
 // MARK: - Chatbot API with Conversation History
 class ChatbotAPI: ObservableObject {
-    private let apiKey = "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"  // Replace with your actual API key
+    private let apiKey = ""  // Replace with your actual API key
     
     @Published var conversation: [ChatMessage] = [
         ChatMessage(
